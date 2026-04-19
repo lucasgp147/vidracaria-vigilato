@@ -1,0 +1,16 @@
+{
+  "name": "vidracaria-vigilato",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "start": "python3 -m http.server 4173"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0",
+    "vercel": "^51.7.0",
+    "vitest": "^3.2.4"
+  }
+}
